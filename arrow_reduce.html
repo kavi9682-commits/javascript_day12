@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+<title>Assignment</title>
+<script>
+function display()
+{
+ let menuitems = [10.50, 5.25, 8.75, 15.00];
+ 
+ let result=menuitems.reduce((acc,n) => n+acc,0 );
+
+ document.write(result/menuitems.length);
+}
+</script>
+</head>
+
+<body>
+
+<form>
+
+<input type="button" value="click" onclick="display()"/>
+</form>
+</body>
+</html>

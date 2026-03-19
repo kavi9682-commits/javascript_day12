@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+<title>Assignment</title>
+<script>
+function display()
+{
+ let products = [{ name: "Shirt", price: 20 }, { name: "Shoes", price: 50 }];
+ 
+ let result=products.map( item=> item.price+(item.price*0.1));
+
+ document.write(result);
+}
+</script>
+</head>
+
+<body>
+
+<form>
+
+<input type="button" value="click" onclick="display()"/>
+</form>
+</body>
+</html>
